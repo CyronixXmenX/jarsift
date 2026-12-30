@@ -1,0 +1,9 @@
+[package]
+name = "jarsift"
+version = "0.1.0"
+edition = "2024"
+description = "Static scanner that flags suspicious behaviour in Java .jar files without running them"
+license = "MIT"
+
+[dependencies]
+zip = { version = "2", default-features = false, features = ["deflate"] }
